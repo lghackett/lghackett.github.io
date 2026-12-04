@@ -1,35 +1,42 @@
 ---
 permalink: /teaching/
 title: "Teaching"
-max-width: 90%
+classes: wide
 ---
 
 ## Courses taught
 
-**UC Berkeley**
+<div class="teaching">
+  <div class="teaching__school">UC Berkeley</div>
+  <div class="teaching__role">Instructor of record</div>
+  <ul class="teaching__courses">
+    <li>Economics bootcamp for Masters in Development Practice</li>
+  </ul>
+  <div class="teaching__role">Teaching assistant</div>
+  <ul class="teaching__courses">
+    <li>ECON C151: Development Economics</li>
+    <li>ARE 212: PhD Econometrics</li>
+    <li>Workshop for First-time GSIs</li>
+  </ul>
+</div>
 
-_Instructor of record_
-
-- Economics bootcamp for Masters in Development Practice
-
-_Teaching assistant_
-
-- ECON C151: Development Economics
-- ARE 212: PhD Econometrics 
-- Workshop for First-time GSIs 
-
-**CIDE, Mexico City**
-
-_Instructor of record_
-
-- Advanced Macroeconomics, Master's level 
-- Macroeconomics bootcamp for Masters students 
-- Advanced Macroeconomics, Undergraduate level
-
-_Teaching assistant_
-
-- Advanced Econometrics, Master's level
-
+<div class="teaching">
+  <div class="teaching__school">CIDE, Mexico City</div>
+  <div class="teaching__role">Instructor of record</div>
+  <ul class="teaching__courses">
+    <li>Advanced Macroeconomics, Master's level</li>
+    <li>Macroeconomics bootcamp for Masters students</li>
+    <li>Advanced Macroeconomics, Undergraduate level</li>
+  </ul>
+  <div class="teaching__role">Teaching assistant</div>
+  <ul class="teaching__courses">
+    <li>Advanced Econometrics, Master's level</li>
+  </ul>
+</div>
 
 ## Awards
-- Outstanding Graduate Student Instructor, UC Berkeley 2021
+
+<div class="paper">
+  <div class="paper__title">Outstanding Graduate Student Instructor</div>
+  <div class="paper__authors">UC Berkeley, 2021</div>
+</div>

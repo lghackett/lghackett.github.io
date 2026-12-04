@@ -1,0 +1,130 @@
+---
+# Only the main Sass file needs front matter (the dashes are enough)
+---
+
+@charset "utf-8";
+
+@import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
+@import "minimal-mistakes"; // main partials
+
+/* ------------------------------------------------------------------
+   Paper entries on the Research page
+   Each paper is: title, co-authors, optional details line, optional abstract.
+   Sizes are in em so they scale with the theme's font size on small screens
+   (at full width 1em = 20px, so 0.8em = 16px and 0.75em = 15px).
+   ------------------------------------------------------------------ */
+
+$paper-muted: #6b7177; // gray for secondary text
+
+/* One consistent gap between papers */
+.paper {
+  margin-bottom: 1.25em;
+}
+
+/* Title: a step below the section headings, same look whether or not it is a link */
+.paper__title {
+  font-size: 0.9em;
+  font-weight: 600;
+  line-height: 1.35;
+
+  a {
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}
+
+/* Co-authors: own line, smaller and gray */
+.paper__authors {
+  margin-top: 0.15em;
+  font-size: 0.75em;
+  line-height: 1.35;
+}
+
+/* Journal line for published papers: same dark text as co-authors, journal name in italics.
+   When a paper comes out, change the words, e.g. "Journal of Labor Economics, 2027, 45(2)",
+   and wrap the journal name in a link to the DOI if you like. */
+.paper__journal {
+  margin-top: 0.15em;
+  font-size: 0.75em;
+  line-height: 1.35;
+}
+
+.paper__journal-name {
+  font-style: italic;
+  font-weight: 600;
+}
+
+/* "Presented at" line: small, gray and tight */
+.paper__meta {
+  margin-top: 0.3em;
+  font-size: 0.75em;
+  line-height: 1;
+  color: $paper-muted;
+}
+
+/* "Abstract" toggle: same small size as the details line */
+.paper__abstract summary {
+  margin-top: 0.3em;
+  font-size: 0.75em;
+  color: $paper-muted;
+  cursor: pointer;
+}
+
+/* Work in progress: a tighter list (no links, details or abstracts) */
+.paper--wip {
+  margin-bottom: 0.8em;
+}
+
+/* Abstract text: justified and tight */
+.abstract {
+  padding-left: 20px;
+}
+
+.abstract p {
+  margin: 0.4em 0 0;
+  font-size: 0.75em;
+  line-height: 1;
+  text-align: justify;
+  text-justify: inter-word;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+}
+
+/* ------------------------------------------------------------------
+   Teaching page: one block per school, with role labels and course lists.
+   Uses the same sizes and grays as the paper entries above.
+   ------------------------------------------------------------------ */
+
+.teaching {
+  margin-bottom: 1.25em;
+}
+
+/* School name: same look as a paper title */
+.teaching__school {
+  font-size: 0.9em;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+/* "Instructor of record" / "Teaching assistant": small gray label */
+.teaching__role {
+  margin-top: 0.5em;
+  font-size: 0.75em;
+  color: $paper-muted;
+}
+
+/* Courses: compact list, no bullets, same size as co-author lines */
+.teaching__courses {
+  margin: 0.1em 0 0;
+  padding-left: 0;
+  list-style: none;
+  font-size: 0.8em;
+  line-height: 1.4;
+
+  li {
+    margin: 0;
+  }
+}
